@@ -7,3 +7,7 @@
     * Before merging, the master branch should be synced with the upstream (using GitHub UI).
     * Perform merging on local repo (create a commit saying "Merging the release X.Y.Z into certik") and then create a PR.
 * `dev` branch: This is used by the crytic devs and we don't use this branch.
+
+
+## Our feature branch naming
+Not to be confused with the upstream branches, our feature branches should be prefixed by "certik/", like `certik/fix-something`.
